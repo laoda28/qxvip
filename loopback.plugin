@@ -1,0 +1,10 @@
+#!name = Local Loopback
+#!desc = 本地回环（SideStore / StikDebug 等使用）
+#!system = iOS, iPadOS
+
+[General]
+include-tun = 10.7.0.1/32
+ipv6-vif = off
+
+[IP Rewrite]
+10.7.0.1 = reflect
